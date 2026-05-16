@@ -1,5 +1,5 @@
 <h3 align="left">About myself:</h3>
-<p align="left">I'm interested in automating cloud infrastructure and building secure systems. Currently learning AWS, IaC, and offensive security concepts. Open to collaborating on student projects.</p>
+<p align="left">I'm interested in automating cloud infrastructure and building secure systems. Currently learning AWS, IaC, and offensive security.</p>
 
 ---
 
